@@ -1,2 +1,2 @@
 # renovate: bumpVersion=true
-task_bundle: quay.io/konflux-ci/tekton-catalog/task-buildah-oci-ta-min:0.10.5@sha256:de644e1dee81463bd47e4e5a33688d4ef40cd963f0a17fccc9cf11ca92eea471
+task_bundle: quay.io/konflux-ci/tekton-catalog/task-buildah-oci-ta-min:0.16.1@sha256:7120f2f7f66ec6a3b32c4a7cd01bf954c260eb05e20f85fc3f1a8cb85f64b781
