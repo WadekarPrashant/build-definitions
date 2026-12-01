@@ -105,7 +105,7 @@ spec:
         name: workdir
   steps:
     - name: use-trusted-artifact
-      image: quay.io/konflux-ci/build-trusted-artifacts:latest@sha256:d5bdc1fce147691cc30b7aed79a602d132ff884a64b5ffc24cb7c7f074c191e7
+      image: quay.io/konflux-ci/build-trusted-artifacts:latest@sha256:96f3a46c3c7e95bd9fec4bdefaf1199f4e548a4917736453b13dfbfe0252fc24
       args:
         - use
         - $(params.SOURCE_ARTIFACT)=/var/workdir/source
